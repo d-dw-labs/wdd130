@@ -244,6 +244,152 @@ button {
   justify-self: center;
 }
 
+/* Home Page Layout */
+.home {
+  position: relative;
+  margin-bottom: 10px;
+}
+
+.home h1 {
+  position: absolute;
+  text-align: center;
+  width: 100%;
+  color: white;
+}
+
+.home img {
+  display: block;
+  width: 100%;
+}
+
+.signup {
+  width: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  margin: 10px 0 10px 0;
+}
+
+.signup form {
+  grid-column: 1;
+  margin: 10px;
+}
+
+.wild-call {
+  margin: 5px;
+  position: relative;
+}
+
+.wild-call h2 {
+  position: absolute;
+  top: 10px;
+  width: 100%;
+  font-size: larger;
+  text-align: center;
+  color: white;
+}
+
+.wild-call img {
+  width: 100%;
+}
+
+.wild-call a {
+  text-decoration: none;
+  color: #0b4f6c;
+}
+
+.signup img {
+  width: 95%;
+  margin-left: 10px;
+}
+
+.come-and-see a {
+  text-decoration: none;
+  color: #0b4f6c;
+}
+
+/* Trips Page */
+
+.trips-page {
+  width: auto;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  align-items: center;
+  margin: 10px 0 10px 0;
+
+}
+
+.trips-page h2 {
+  grid-column: 1 / -1;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.trips-page h3 {
+  text-align: center;
+}
+
+.trips-page img {
+  width: 80%;
+}
+
+.trips-page figure.img-01 {
+  grid-column: 1;
+}
+
+.trips-page figure.img-02 {
+  grid-column: 1;
+}
+
+.trips-page figure.img-03 {
+  grid-column: 1;
+}
+
+.trips-page .trip-01 {
+  grid-column: 2
+}
+
+.trips-page .trip-02 {
+  grid-column: 2;
+}
+
+.trips-page .trip-03 {
+  grid-column: 2;
+}
+
+table {
+  grid-column: 1/-1;
+  border-collapse: collapse;
+  border: 2px solid #376E91;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 1px;
+}
+
+caption {
+  border-top: 2px solid #376E91;
+  border-left: 2px solid #376E91;
+  border-right: 2px solid #376E91;
+  font-weight: 700;
+  padding: 8px 12px;
+}
+
+th,
+td {
+  border: 1px solid #376E91;
+  text-align: center;
+  padding: 8px 12px;
+}
+
+thead tr {
+  background-color: #0b4f6c;
+  color: white;
+  font-weight: 700;
+}
+
+.trips-page a {
+  color: #0b4f6c;
+}
+
 /* Footer */
 footer {
   display: grid;
